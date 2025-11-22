@@ -1,0 +1,22 @@
+<div class="slider">
+  <button (click)="prev()">◀</button>
+
+  <img [src]="imageList[index]" width="300" height="200" />
+
+  <button (click)="next()">▶</button>
+</div>
+
+<br /><br />
+
+<button class="button2"
+  (click)="toggleColors()"
+  [style.background]="isGreen ? 'green' : 'red'"
+>
+  Click Me pls
+</button>
+
+<br><br>
+
+<p [style.color]="isTextGreen ? 'green' : 'blue'">
+  ეს ტექსტი იცვლის ფერს ყოველ დაჭერისას
+</p>
